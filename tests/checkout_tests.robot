@@ -1,11 +1,12 @@
 *** Settings ***
-Resource    ../../resources/ui/browser.resource
+Resource    ../resources/browser.resource
 
 Test Setup    Open SauceDemo
 Test Teardown    Close SauceDemo
 
 *** Test Cases ***
 User Can Complete A Purchase
+    [Tags]    checkout    positive
     Log In As Standard User
     Click    ${BACKPACK_ADD_BUTTON}
     Click    ${CART_LINK}
@@ -14,7 +15,8 @@ User Can Complete A Purchase
     Click    ${FINISH_BUTTON}
     Get Text    ${ORDER_CONFIRMATION}    ==    Thank you for your order!
 
-Checkout Requires Customer Informations
+Checkout Requires Customer Information
+    [Tags]    checkout    negative
     Log In As Standard User
     Click    ${BACKPACK_ADD_BUTTON}
     Click    ${CART_LINK}

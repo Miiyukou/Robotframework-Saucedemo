@@ -1,8 +1,10 @@
 *** Variables ***
 ${SAUCEDEMO_USERNAME}    standard_user
 ${SAUCEDEMO_PASSWORD}    secret_sauce
+
 ${INVALID_USERNAME}      invalid_user
 ${INVALID_PASSWORD}      invalid_password
+
 ${PROBLEM_USERNAME}    problem_user
 ${VISUAL_USERNAME}    visual_user
 
