@@ -24,4 +24,4 @@ jobs:
 
         -   name: Run RobotFramework tests
             run: |
-                rfbrowser run --outputdir results tests/
+                robot -d results tests/
